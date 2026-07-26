@@ -1,0 +1,11 @@
+const CONFIG = {
+  name: "MSB",
+  nickname: "Cutie",
+  song: "https://youtu.be/...",
+  letter: "...",
+  reasons: [
+    "Your smile",
+    "Your kindness",
+    "Your laugh"
+  ]
+};
